@@ -1,0 +1,10 @@
+[project]
+name = "teleagent"
+version = "0.1.0"
+description = "Local-first AI assistant for communication systems research"
+requires-python = ">=3.10"
+dependencies = []
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+

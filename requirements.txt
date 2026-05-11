@@ -1,0 +1,11 @@
+streamlit>=1.35
+pymupdf>=1.24
+pdfplumber>=0.11
+pypdf>=4.2
+chromadb>=0.5
+arxiv>=2.1
+beautifulsoup4>=4.12
+feedparser>=6.0
+requests>=2.32
+python-dateutil>=2.9
+openai>=1.60

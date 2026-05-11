@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+data/
+.env
+.streamlit/secrets.toml
+.claude/
+.idea/
+.vscode/
+*.log
+
